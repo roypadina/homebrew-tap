@@ -9,6 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ## 2026-11-30
 
 ### Changed
+- `ntfybar` 1.8.1 (support card waits until you are settled; shortcut fixes)
 - `ntfybar` 1.8.0 (per-topic global shortcuts: copy the latest message or run a command on it and copy its output; Run command rule output)
 
 ## 2026-11-27
