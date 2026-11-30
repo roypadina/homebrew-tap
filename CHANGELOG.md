@@ -6,6 +6,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-11-30
+
+### Changed
+- `ntfybar` 1.8.0 (per-topic global shortcuts: copy the latest message or run a command on it and copy its output; Run command rule output)
+
 ## 2026-11-27
 
 ### Changed
