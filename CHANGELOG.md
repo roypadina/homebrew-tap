@@ -6,6 +6,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-02
+
+### Changed
+- `agentctl` 0.15.0 (inside Ghostex, Claude renames the session itself instead of asking you to `/rename`)
+
 ## 2026-11-30
 
 ### Changed
