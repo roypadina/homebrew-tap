@@ -1,10 +1,10 @@
 cask "agents-monitor" do
-  version "1.14.1"
-  sha256 "49295fe494050fe9f17ef37a136e40b19181fed1d2a5723bb50aa12a137c4349"
+  version "1.15.0"
+  sha256 "856a427deb95bbe2e9eb0dc196012a3175160cf39222fa60663c3b49ef70672a"
 
   url "https://github.com/roypadina/AgentsMonitor/releases/download/v#{version}/AgentsMonitor.zip"
   name "Agents Monitor"
-  desc "Menu-bar monitor for Claude Code, Codex and OpenRouter usage across accounts"
+  desc "Menu-bar monitor for Claude Code, Codex, OpenRouter and Anthropic API usage"
   homepage "https://github.com/roypadina/AgentsMonitor"
 
   auto_updates true

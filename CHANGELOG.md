@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 - `agentctl` 0.15.0 (inside Ghostex, Claude renames the session itself instead of asking you to `/rename`)
+- `agents-monitor` 1.15.0 (Anthropic API spend per key, last 30 days, from an Admin API key)
 
 ## 2026-11-30
 
