@@ -9,6 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ## 2026-12-03
 
 ### Changed
+- `agents-session-hopper` 1.21.0 (`--hold <profile>`: force start on a full profile and hold the session there)
 - `agents-session-hopper` 1.20.1 (API-key rows: full name, dollar icon, spend in the usage column)
 - `agents-session-hopper` 1.20.0 (opt-in API-key spend: OpenRouter today/month, Anthropic API last 30 days)
 
