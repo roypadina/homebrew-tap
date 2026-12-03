@@ -6,6 +6,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-03
+
+### Changed
+- `agents-session-hopper` 1.20.0 (opt-in API-key spend: OpenRouter today/month, Anthropic API last 30 days)
+
 ## 2026-12-02
 
 ### Changed
