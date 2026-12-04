@@ -6,6 +6,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-04
+
+### Changed
+- `agents-session-hopper` 1.22.0 (extra usage per account with its own priority, one card per account, no-room launch menu, `config on-wake`)
+
 ## 2026-12-03
 
 ### Changed
