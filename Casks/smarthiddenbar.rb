@@ -1,6 +1,6 @@
 cask "smarthiddenbar" do
-  version "1.7.2"
-  sha256 "c1f5abeeb0f72c04487d6c53b875c27d12e99cf2c5424e6edc06a244ccfe1590"
+  version "1.7.3"
+  sha256 "dde0cc1e4435b77622afa79e75b01a57e43cc5527e89ae460a207529d8cadbc6"
 
   url "https://github.com/roypadina/SmartHiddenBar/releases/download/v#{version}/SmartHiddenBar.zip"
   name "SmartHiddenBar"

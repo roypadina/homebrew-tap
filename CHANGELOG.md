@@ -6,6 +6,15 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-05
+
+### Changed
+- `agents-session-hopper` 1.22.1 (no menu-bar tooltip; menu-bar window stays attached to the bar)
+- `vaultbar` 0.5.3 (no menu-bar tooltip: it could get stuck mid-screen on macOS 27)
+- `pullping` 0.7.1 (no menu-bar tooltip: it could get stuck mid-screen on macOS 27)
+- `smarthiddenbar` 1.7.3 (no menu-bar tooltip: it could get stuck mid-screen on macOS 27)
+- `obsidian-vault-git-watcher` 0.5.3 (no menu-bar tooltip: it could get stuck mid-screen on macOS 27)
+
 ## 2026-12-04
 
 ### Changed
