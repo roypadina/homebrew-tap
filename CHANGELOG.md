@@ -6,6 +6,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-06
+
+### Changed
+- `agents-session-hopper` 1.22.2 (on-wake command runs with a minimal login environment)
+
 ## 2026-12-05
 
 ### Changed
