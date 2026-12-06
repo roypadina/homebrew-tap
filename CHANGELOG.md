@@ -9,6 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ## 2026-12-06
 
 ### Changed
+- `ntfybar` 1.9.0 (Send clipboard shortcut per topic; menu Send Clipboard removed)
 - `agents-session-hopper` 1.22.2 (on-wake command runs with a minimal login environment)
 - `pullping` 0.7.2 (review reminders and panels follow what happened on GitHub)
 
