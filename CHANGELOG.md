@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 - `agents-session-hopper` 1.22.2 (on-wake command runs with a minimal login environment)
+- `pullping` 0.7.2 (review reminders and panels follow what happened on GitHub)
 
 ## 2026-12-05
 
