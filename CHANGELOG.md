@@ -9,6 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ## 2026-12-07
 
 ### Changed
+- `ntfybar` 1.10.0 (NtfyBar Guide + What's New after updates; Ko-fi receipt says since when it counts)
 - `agents-monitor` 1.16.0 (Agents Monitor Guide + What's New after updates)
 - `agents-session-hopper` 1.24.0 (warm-up cloud jobs: `sessionhopper warmup cloud create|list|off`)
 - `maccyplus` 2.12.0 (MaccyPlus Guide + What's New after updates; Check for Updates in the popup; upstream Maccy 2.8.0)
