@@ -13,6 +13,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 - `agents-session-hopper` 1.24.0 (warm-up cloud jobs: `sessionhopper warmup cloud create|list|off`)
 - `maccyplus` 2.12.0 (MaccyPlus Guide + What's New after updates; Check for Updates in the popup; upstream Maccy 2.8.0)
 - `agents-session-hopper` 1.23.0 (opt-in warm-up: start 5-hour windows early; menu-bar panel stays under the bar)
+- `pullping` 0.7.5 (one GitHub request per search: no more "Failed: HTTP 502" at busy hours)
 - `pullping` 0.7.4 (a passing GitHub 502/503/504 is retried instead of failing the account)
 - `pullping` 0.7.3 (resuming an open Ghostex session sends it the prompt)
 - `meetalert` 1.13.0 (support card waits until you are settled, auto-snoozes, measured stats only)
