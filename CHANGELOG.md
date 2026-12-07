@@ -9,6 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ## 2026-12-07
 
 ### Changed
+- `meetalert` 1.13.0 (support card waits until you are settled, auto-snoozes, measured stats only)
 - `meetalert` 1.12.1 (Menu Bar setting now sticks; 1.12.0 added menu bar display modes per built-in / external display)
 
 ## 2026-12-06
