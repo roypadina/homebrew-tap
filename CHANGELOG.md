@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 - `agents-session-hopper` 1.23.0 (opt-in warm-up: start 5-hour windows early; menu-bar panel stays under the bar)
+- `pullping` 0.7.4 (a passing GitHub 502/503/504 is retried instead of failing the account)
 - `pullping` 0.7.3 (resuming an open Ghostex session sends it the prompt)
 - `meetalert` 1.13.0 (support card waits until you are settled, auto-snoozes, measured stats only)
 - `meetalert` 1.12.1 (Menu Bar setting now sticks; 1.12.0 added menu bar display modes per built-in / external display)
