@@ -6,6 +6,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-07
+
+### Changed
+- `meetalert` 1.12.0 (menu bar display modes: full, time only or minimal, per built-in / external display)
+
 ## 2026-12-06
 
 ### Changed
