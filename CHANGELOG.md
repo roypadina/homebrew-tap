@@ -9,6 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ## 2026-12-07
 
 ### Changed
+- `maccyplus` 2.12.0 (MaccyPlus Guide + What's New after updates; Check for Updates in the popup; upstream Maccy 2.8.0)
 - `agents-session-hopper` 1.23.0 (opt-in warm-up: start 5-hour windows early; menu-bar panel stays under the bar)
 - `pullping` 0.7.4 (a passing GitHub 502/503/504 is retried instead of failing the account)
 - `pullping` 0.7.3 (resuming an open Ghostex session sends it the prompt)
