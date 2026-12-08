@@ -9,6 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ## 2026-12-08
 
 ### Changed
+- `pullping` 0.8.0 (PullPing Guide + What's New after updates)
 - `vaultbar` 0.6.0 (VaultBar Guide + What's New after updates; Ko-fi card waits until you are settled)
 - `languard` 1.5.0 (LanGuard Guide + What's New after updates; Ko-fi card waits until you are settled)
 - `meetalert` 1.14.0 (travel-lead alert never rings the phone; optional Urgent even at the Mac)
