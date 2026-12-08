@@ -6,6 +6,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-08
+
+### Changed
+- `meetalert` 1.14.0 (travel-lead alert never rings the phone; optional Urgent even at the Mac)
+
 ## 2026-12-07
 
 ### Changed
