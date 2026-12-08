@@ -1,6 +1,6 @@
 cask "vaultbar" do
-  version "0.5.3"
-  sha256 "1f7296852a9cd1e3477125de6cc1839d3d4955270efee4f6ff01d1f33dd86c49"
+  version "0.6.0"
+  sha256 "9981db31ef1098890910459b989b9ae617090211971a1fc3a567c8b59676df3f"
 
   url "https://github.com/roypadina/VaultBar/releases/download/v#{version}/VaultBar.zip"
   name "VaultBar"
