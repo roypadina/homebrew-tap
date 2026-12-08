@@ -9,6 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ## 2026-12-08
 
 ### Changed
+- `languard` 1.5.0 (LanGuard Guide + What's New after updates; Ko-fi card waits until you are settled)
 - `meetalert` 1.14.0 (travel-lead alert never rings the phone; optional Urgent even at the Mac)
 - `pullping` 0.7.6 (Resume note: write the sentence a resumed agent session gets)
 
