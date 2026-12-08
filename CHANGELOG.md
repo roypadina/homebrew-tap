@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 - `meetalert` 1.14.0 (travel-lead alert never rings the phone; optional Urgent even at the Mac)
+- `pullping` 0.7.6 (Resume note: write the sentence a resumed agent session gets)
 
 ## 2026-12-07
 
