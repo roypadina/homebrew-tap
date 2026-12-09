@@ -9,6 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ## 2026-12-09
 
 ### Changed
+- `meetalert` 1.14.1 (answering on the Mac also quiets a ringing phone)
 - `smarthiddenbar` 1.8.0 (SmartHiddenBar Guide + What's New after updates)
 - `agents-session-hopper` 1.25.1 (time labels relative to the moment they describe; warm-up tests fixed)
 
