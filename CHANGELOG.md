@@ -6,6 +6,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-10
+
+### Changed
+- `meetalert` 1.15.1 (an opening alert pushes the ones below down instead of covering them)
+
 ## 2026-12-09
 
 ### Changed
