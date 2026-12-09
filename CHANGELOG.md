@@ -9,6 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ## 2026-12-09
 
 ### Changed
+- `meetalert` 1.15.0 (alert styles per case: Island, Capsule, Hairline; MeetAlert Guide + What's New)
 - `pullping` 0.8.1 (Resume Session works again with Ghostex's switch-to-session notice)
 - `agents-session-hopper` 1.25.2 (moves to another account no longer stop at Claude Code's account dialog)
 - `meetalert` 1.14.1 (answering on the Mac also quiets a ringing phone)
