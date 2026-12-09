@@ -6,6 +6,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-09
+
+### Changed
+- `agents-session-hopper` 1.25.1 (time labels relative to the moment they describe; warm-up tests fixed)
+
 ## 2026-12-08
 
 ### Changed
