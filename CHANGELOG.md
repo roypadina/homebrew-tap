@@ -12,6 +12,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 - `agents-session-hopper` 1.26.0 (alerts as the app's own pop-up: Handoff shows the session moving between accounts; Island, Capsule, Hairline per case)
 - `meetalert` 1.15.1 (an opening alert pushes the ones below down instead of covering them)
 - `ntfybar` 1.11.0 (popup styles: Thread, Hairline, Capsule, Island; a style per priority)
+- `pullping` 0.9.0 (pop-up styles per case: Hairline, Capsule, Island; bursts grouped into one Digest card)
 
 ## 2026-12-09
 
