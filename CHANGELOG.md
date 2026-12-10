@@ -6,6 +6,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-11
+
+### Added
+- `agent-reminders` 0.1.0 (BETA: reminders that bring your agent sessions back)
+
 ## 2026-12-10
 
 ### Changed

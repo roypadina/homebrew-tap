@@ -30,11 +30,13 @@ brew install --cask roypadina/tap/languard
 | [claude-jam](https://github.com/roypadina/claude-jam) | Share one real Claude Code session with other humans | `brew install roypadina/tap/claude-jam` | CLI, needs Node 22+ and tmux | Any |
 | [NtfyBar](https://github.com/roypadina/NtfyBar) | ntfy notifications on your Mac: popups that stay, rules, commands and sandboxed plugins | `brew install --cask roypadina/tap/ntfybar` | 14+ | Universal |
 | [PullPing](https://github.com/roypadina/PullPing) | Know when your pull requests need you, across every GitHub account | `brew install --cask roypadina/tap/pullping` | 14+ | Universal |
+| [Agent Reminders](https://github.com/roypadina/AgentReminders) | BETA: reminders your coding agents set, one click resumes the same session | `brew install --cask roypadina/tap/agent-reminders` | 14+ | Universal |
 
 ## Casks
 
 | Cask | Description |
 |---|---|
+| **agent-reminders** | BETA. Menu-bar reminders that bring coding-agent sessions back: Claude Code and Codex set them from their own session with the `agent-reminders` command; when one is due, a pop-up resumes the same session with the agent's prompt in one click (or starts a new one, or runs a shell command), snooze, done and dismiss for you and the agent, opt-in automatic runs, catch-up and late rules, optional ntfy phone pushes. [Repo](https://github.com/roypadina/AgentReminders) |
 | **agentctl** | Terminal menu to start or resume Claude/Codex coding-agent sessions (CLI only). [Repo](https://github.com/roypadina/agentctl) |
 | **agents-monitor** | Menu-bar monitor for Claude Code and Codex usage limits across multiple accounts, plus OpenRouter keys and spend alerts, Anthropic API spend per key, with usage graphs and burn-rate warnings. [Repo](https://github.com/roypadina/AgentsMonitor) |
 | **agents-session-hopper** | Profiles for Claude Code: your own accounts side by side, confirmed hand-off of a conversation to another when one runs low, or a wait for the reset when all are full; a setup window for the whole multi-account setup; profile priorities and optional pay-per-use fallbacks on your own key (OpenRouter, Anthropic API, or any Anthropic-compatible gateway); the VS Code side panel too; messaging between sessions on all your accounts; pop-up alerts on your Mac (Handoff: the session going from one account to another; several at once as one group) and on your phone (ntfy); per-profile thresholds; per-account extra usage with its own priority; pause an account; shared MCP logins for setup-token profiles; opt-in warm-up that starts 5-hour windows early; menu-bar app + `sessionhopper` CLI (also for Linux, from the release page). [Repo](https://github.com/roypadina/AgentsSessionHopper) |
