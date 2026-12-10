@@ -9,6 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ## 2026-12-10
 
 ### Changed
+- `ntfybar` 1.12.0 (several popups at once arrive as one group; click a row to open it)
 - `agents-monitor` 1.18.1 (What's New after updates is always on; the Settings switch is gone)
 - `agents-session-hopper` 1.26.1 (What's New after updates is always on; the Settings switch is gone)
 - `languard` 1.5.1 (What's New after updates is always on; the Settings switch is gone)
