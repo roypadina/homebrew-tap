@@ -13,6 +13,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 - `agents-session-hopper` 1.26.1 (What's New after updates is always on; the Settings switch is gone)
 - `languard` 1.5.1 (What's New after updates is always on; the Settings switch is gone)
 - `maccyplus` 2.12.1 (What's New after updates is always on; the Settings switch is gone)
+- `meetalert` 1.16.0 (several alerts at once arrive as one group; click a row to open it)
 - `meetalert` 1.15.2 (What's New after updates is always on; the Settings switch is gone)
 - `ntfybar` 1.11.1 (What's New after updates is always on; the Settings switch is gone)
 - `pullping` 0.9.1 (What's New after updates is always on; the Settings switch is gone)
