@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Added
 - `agent-reminders` 0.1.0 (BETA: reminders that bring your agent sessions back)
+- `keycut` 0.1.0 (new: menu-bar registry of the keyboard shortcuts you keep, with the `keycut` CLI)
 
 ## 2026-12-10
 
