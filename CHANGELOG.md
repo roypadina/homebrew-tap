@@ -9,6 +9,15 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ## 2026-12-10
 
 ### Changed
+- `agents-monitor` 1.18.1 (What's New after updates is always on; the Settings switch is gone)
+- `agents-session-hopper` 1.26.1 (What's New after updates is always on; the Settings switch is gone)
+- `languard` 1.5.1 (What's New after updates is always on; the Settings switch is gone)
+- `maccyplus` 2.12.1 (What's New after updates is always on; the Settings switch is gone)
+- `meetalert` 1.15.2 (What's New after updates is always on; the Settings switch is gone)
+- `ntfybar` 1.11.1 (What's New after updates is always on; the Settings switch is gone)
+- `pullping` 0.9.1 (What's New after updates is always on; the Settings switch is gone)
+- `smarthiddenbar` 1.8.1 (What's New after updates is always on; the Settings switch is gone)
+- `vaultbar` 0.6.1 (What's New after updates is always on; the Settings switch is gone)
 - `agents-monitor` 1.18.0 (collapse the Anthropic API key list; pick the keys that stay visible)
 - `agents-monitor` 1.17.0 (Meter toasts: % used on a bar, the limit and the reset time; Alert Style per case: Meter, Hairline, Capsule, Island)
 - `agents-session-hopper` 1.26.0 (alerts as the app's own pop-up: Handoff shows the session moving between accounts; Island, Capsule, Hairline per case)
