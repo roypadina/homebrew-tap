@@ -1,6 +1,6 @@
 cask "agents-monitor" do
-  version "1.18.1"
-  sha256 "4ac3c397bcf0499a10349900db8c33a405493cf2634c163e062841be71ad743a"
+  version "1.19.0"
+  sha256 "1c54b33995a35d2a5ce64dcc889062be3a506a072dec4bd53cda28c52f8a9f53"
 
   url "https://github.com/roypadina/AgentsMonitor/releases/download/v#{version}/AgentsMonitor.zip"
   name "Agents Monitor"
