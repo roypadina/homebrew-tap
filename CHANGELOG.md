@@ -17,6 +17,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 - `agent-reminders` 0.1.1 (sessions can open in cmux and VS Code)
 - `agentctl` 0.15.1 (the rename hook asks unnamed sessions from their second prompt again)
 - `pullping` 0.11.0 (Island pop-ups with repository, branch, who and what was said; rule filters; settings from the `pullping` CLI)
+- `meetalert` 1.17.0 (Report a Bug… and Request a Feature… from the menu, filed as GitHub issues)
 
 ## 2026-12-10
 
