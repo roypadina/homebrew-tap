@@ -18,6 +18,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 - `languard` 1.6.0 (Report a Bug… and Request a Feature… in the menu; anonymous usage data you can turn off)
 - `smarthiddenbar` 1.9.0 (Report a Bug… and Request a Feature… in the menu; anonymous usage data you can turn off)
 - `window-organizer` 0.6.0 (Report a Bug… and Request a Feature… in the menu; anonymous usage data you can turn off)
+- `maccyplus` 2.13.0 (Report a Bug… and Request a Feature… in the menu; anonymous usage data you can turn off)
 
 ## 2026-12-11
 
