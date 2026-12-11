@@ -6,6 +6,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-12
+
+### Changed
+- `languard` 1.6.0 (Report a Bug… and Request a Feature… in the menu; anonymous usage data you can turn off)
+
 ## 2026-12-11
 
 ### Added
