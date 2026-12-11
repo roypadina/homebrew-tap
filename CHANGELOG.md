@@ -19,7 +19,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 - `agentctl` 0.15.1 (the rename hook asks unnamed sessions from their second prompt again)
 - `pullping` 0.11.0 (Island pop-ups with repository, branch, who and what was said; rule filters; settings from the `pullping` CLI)
 - `meetalert` 1.17.0 (Report a Bug… and Request a Feature… from the menu, filed as GitHub issues)
-- `agents-monitor` 1.20.0 (new popover: fill-pill rows and a page per account with history and its own extra usage)
+- `agents-monitor` 1.20.1 (new popover: fill-pill rows and a page per account with history and its own extra usage; the extra-usage alert switch works while Alerts is off)
 
 ## 2026-12-10
 
