@@ -12,6 +12,9 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 - `agent-reminders` 0.1.0 (BETA: reminders that bring your agent sessions back)
 - `keycut` 0.1.0 (new: menu-bar registry of the keyboard shortcuts you keep, with the `keycut` CLI)
 
+### Changed
+- `agentctl` 0.15.1 (the rename hook asks unnamed sessions from their second prompt again)
+
 ## 2026-12-10
 
 ### Changed
