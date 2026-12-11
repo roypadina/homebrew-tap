@@ -9,6 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ## 2026-12-12
 
 ### Changed
+- `agent-reminders` 0.2.0 (Report a Bug… and Request a Feature… in the menu; anonymous usage data you can turn off)
 - `obsidian-vault-git-watcher` 0.6.0 (Report a Bug… and Request a Feature… in the menu; anonymous usage data you can turn off)
 - `agents-session-hopper` 1.29.0 (Report a Bug… and Request a Feature… in the menu; anonymous usage data you can turn off)
 - `vaultbar` 0.7.0 (Report a Bug… and Request a Feature… in the menu; anonymous usage data you can turn off)
