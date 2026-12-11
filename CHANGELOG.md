@@ -9,6 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ## 2026-12-12
 
 ### Changed
+- `pullping` 0.12.0 (Report a Bug… and Request a Feature… in the menu; anonymous usage data you can turn off)
 - `agents-monitor` 1.21.0 (Report a Bug… and Request a Feature… in the menu; anonymous usage data you can turn off)
 - `ntfybar` 1.13.0 (Report a Bug… and Request a Feature… in the menu; anonymous usage data you can turn off)
 - `languard` 1.6.0 (Report a Bug… and Request a Feature… in the menu; anonymous usage data you can turn off)
