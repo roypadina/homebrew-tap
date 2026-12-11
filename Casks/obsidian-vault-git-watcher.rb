@@ -1,6 +1,6 @@
 cask "obsidian-vault-git-watcher" do
-  version "0.5.3"
-  sha256 "4bfea6eafd2eaa17ee723a4fe82737101af450a720f935309bacedcfc31b752c"
+  version "0.6.0"
+  sha256 "2415c6398b2bd7a6ed623c9ab82d83a204056aac37b72b93f640a6ec62355a67"
 
   url "https://github.com/roypadina/ObsidianVaultGitWatcher/releases/download/v#{version}/ObsidianVaultGitWatcher.zip"
   name "Obsidian Vault Git Watcher"
