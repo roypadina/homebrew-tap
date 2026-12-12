@@ -1,6 +1,6 @@
 cask "agents-session-hopper" do
-  version "1.29.0"
-  sha256 "0387cad28da6a46360f1ebaee9ee54a464a48fe9979c41e02c1d11bacfa88795"
+  version "1.30.0"
+  sha256 "d3e39de80944044b281a5395e51dc3be656f2400130889c181fdcdd949c7bc3b"
 
   url "https://github.com/roypadina/AgentsSessionHopper/releases/download/v#{version}/AgentsSessionHopper.zip"
   name "AgentsSessionHopper"
