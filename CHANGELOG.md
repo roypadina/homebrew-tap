@@ -6,6 +6,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-13
+
+### Changed
+- `ntfybar` 1.14.0 (messages from the last 5 minutes are handled as usual after a reconnect; retries after a sign-in or redirect error; fixes for lost messages and dropped network changes)
+
 ## 2026-12-12
 
 ### Changed
