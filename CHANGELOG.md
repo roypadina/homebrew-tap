@@ -9,6 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ## 2026-12-13
 
 ### Changed
+- `ntfybar` 1.14.1 (every pop-up shows the app icon and name at its top left)
 - `meetalert` 1.17.1 (every pop-up shows the app icon and name at its top left)
 - `agents-session-hopper` 1.30.1 (menu-bar window no longer opens lower after a card, slightly wider so every row fits; in-app reports back)
 - `ntfybar` 1.14.0 (messages from the last 5 minutes are handled as usual after a reconnect; retries after a sign-in or redirect error; fixes for lost messages and dropped network changes)
