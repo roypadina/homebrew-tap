@@ -9,6 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ## 2026-12-13
 
 ### Changed
+- `agents-monitor` 1.21.1 (every pop-up shows the app icon and name at its top left)
 - `pullping` 0.12.1 (every pop-up shows the app icon and name at its top left)
 - `ntfybar` 1.14.1 (every pop-up shows the app icon and name at its top left)
 - `meetalert` 1.17.1 (every pop-up shows the app icon and name at its top left)
