@@ -9,6 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ## 2026-12-13
 
 ### Changed
+- `pullping` 0.12.2 (a started agent run replaces the pop-up's buttons with a status line; the default agent prompt links new sessions and ends them when done)
 - `agents-session-hopper` 1.30.2 (every pop-up shows the app icon and name at its top left)
 - `agent-reminders` 0.2.2 (every pop-up shows the app icon and name at its top left)
 - `agents-monitor` 1.21.1 (every pop-up shows the app icon and name at its top left)
