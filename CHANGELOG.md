@@ -14,6 +14,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 - `agents-monitor` 1.23.0 (card popover again, one number in the menu bar, Settings › Appearance; fixes the popover that could open empty)
 - `pullping` 0.13.0 (Dismiss All and a ✕ on every row of a stacked pop-up; the update window closes the status panel)
 - `meetalert` 1.18.0 (Dismiss All and a ✕ on every row of a grouped alert; Xcode 27 build fix)
+- `maccyplus` 2.13.1 (windows opened from the history popup close it right away)
 
 ## 2026-12-13
 
