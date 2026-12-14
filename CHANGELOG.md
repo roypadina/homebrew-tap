@@ -15,6 +15,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 - `pullping` 0.13.0 (Dismiss All and a ✕ on every row of a stacked pop-up; the update window closes the status panel)
 - `meetalert` 1.18.0 (Dismiss All and a ✕ on every row of a grouped alert; Xcode 27 build fix)
 - `maccyplus` 2.13.1 (windows opened from the history popup close it right away)
+- `agent-reminders` 0.3.0 (Dismiss All and a ✕ on every row of a stacked pop-up; the Ko-fi card stays away after a failed launch)
 - `agents-session-hopper` 1.31.0 (the `sessionhopper` process no longer grows without limit; high memory use alert; weekly hold; limit resets on each profile row; Dismiss All on stacked alerts)
 
 ## 2026-12-13
