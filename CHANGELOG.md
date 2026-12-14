@@ -6,6 +6,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-14
+
+### Changed
+- `agents-monitor` 1.22.0 (the All accounts popover shows when each limit resets, under every pill)
+
 ## 2026-12-13
 
 ### Changed
