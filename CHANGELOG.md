@@ -8,6 +8,9 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## 2026-12-14
 
+### Added
+- `agents-messager` 0.1.0 (new cask, BETA: coding agents on paired Macs chat through a relay; zip hosted on the public `agents-messager-join` release, source private)
+
 ### Changed
 - `agents-session-hopper` 1.31.1 (with `gateway manual`, a usage limit never sends a session to an API-key profile on its own; `--resume` keeps the start folder)
 - `agents-monitor` 1.22.0 (the All accounts popover shows when each limit resets, under every pill)
