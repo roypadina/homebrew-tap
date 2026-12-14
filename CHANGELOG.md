@@ -18,6 +18,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 - `agents-monitor` 1.22.1 (popover rows keep their height, no more squeezed reset times)
 - `agents-monitor` 1.23.0 (card popover again, one number in the menu bar, Settings › Appearance; fixes the popover that could open empty)
 - `agents-monitor` 1.23.1 (the collapsed Anthropic API section shows no graph; it opens with the key list)
+- `keycut` 0.1.1 (windows opened from the quick list close it right away)
 - `pullping` 0.13.0 (Dismiss All and a ✕ on every row of a stacked pop-up; the update window closes the status panel)
 - `meetalert` 1.18.0 (Dismiss All and a ✕ on every row of a grouped alert; Xcode 27 build fix)
 - `maccyplus` 2.13.1 (windows opened from the history popup close it right away)

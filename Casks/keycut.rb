@@ -1,6 +1,6 @@
 cask "keycut" do
-  version "0.1.0"
-  sha256 "8f47db59858e0d2eed77cac451547bb4aaa361274c591d79d8d50df782ac786f"
+  version "0.1.1"
+  sha256 "a22bed5e71b543e5bbd7612dbf0b3487ac03852d8455a8ee5a6231aac3011aed"
 
   url "https://github.com/roypadina/KeyCut/releases/download/v#{version}/KeyCut.zip"
   name "KeyCut"
