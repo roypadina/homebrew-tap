@@ -9,6 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ## 2026-12-14
 
 ### Changed
+- `agents-session-hopper` 1.31.1 (with `gateway manual`, a usage limit never sends a session to an API-key profile on its own; `--resume` keeps the start folder)
 - `agents-monitor` 1.22.0 (the All accounts popover shows when each limit resets, under every pill)
 - `agents-monitor` 1.22.1 (popover rows keep their height, no more squeezed reset times)
 - `agents-monitor` 1.23.0 (card popover again, one number in the menu bar, Settings › Appearance; fixes the popover that could open empty)
