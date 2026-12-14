@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 - `agents-monitor` 1.22.0 (the All accounts popover shows when each limit resets, under every pill)
+- `agents-monitor` 1.22.1 (popover rows keep their height, no more squeezed reset times)
 
 ## 2026-12-13
 
