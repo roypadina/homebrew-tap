@@ -9,6 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ## 2026-12-15
 
 ### Changed
+- `agents-session-hopper` 1.32.2 (What's New lists the fixes of each update)
 - `ntfybar` 1.15.1 (What's New lists the fixes of each update)
 - `agent-reminders` 0.3.1 BETA (What's New lists the fixes of each update)
 - `keycut` 0.1.2 (What's New lists the fixes of each update)
