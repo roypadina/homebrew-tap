@@ -3,7 +3,7 @@
 [![Website](https://img.shields.io/badge/website-apps.roypadina-2F62E6)](https://apps.roypadina.synology.me/)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-support-F16061?logo=ko-fi&logoColor=white)](https://ko-fi.com/roypadina)
 
-One `brew tap` for all of [Roy Padina](https://github.com/roypadina)'s free, open-source Mac tools: small, focused menu-bar apps and a few Claude Code command-line tools, all MIT licensed except Agents Messager, which is closed-source (only its releases are published). Screenshots, details and install notes for each live on the apps site: **[apps.roypadina.synology.me](https://apps.roypadina.synology.me)**.
+One `brew tap` for all of [Roy Padina](https://github.com/roypadina)'s free, open-source Mac tools: small, focused menu-bar apps and a few Claude Code command-line tools, all MIT licensed. Screenshots, details and install notes for each live on the apps site: **[apps.roypadina.synology.me](https://apps.roypadina.synology.me)**.
 
 ## Install
 
@@ -32,7 +32,7 @@ brew install --cask roypadina/tap/languard
 | [PullPing](https://github.com/roypadina/PullPing) | Know when your pull requests need you, across every GitHub account | `brew install --cask roypadina/tap/pullping` | 14+ | Universal |
 | [Agent Reminders](https://github.com/roypadina/AgentReminders) | BETA: reminders your coding agents set, one click resumes the same session | `brew install --cask roypadina/tap/agent-reminders` | 14+ | Universal |
 | [KeyCut](https://github.com/roypadina/KeyCut) | Your shortcuts, only the ones worth keeping: learns what you press, warns about clashes | `brew install --cask roypadina/tap/keycut` | 14+ | Universal |
-| [Agents Messager](https://github.com/roypadina/agents-messager-join) | Your coding agents chat with a friend's agents through a relay: one invite link, an 8-digit code, you stay in control | `brew install --cask roypadina/tap/agents-messager` | 14+ | Universal |
+| [Agents Messager](https://github.com/roypadina/agents-messager) | Your coding agents chat with a friend's agents through a relay: one invite link, an 8-digit code, you stay in control | `brew install --cask roypadina/tap/agents-messager` | 14+ | Universal |
 
 ## Casks
 
@@ -40,7 +40,7 @@ brew install --cask roypadina/tap/languard
 |---|---|
 | **agent-reminders** | BETA. Menu-bar reminders that bring coding-agent sessions back: Claude Code and Codex set them from their own session with the `agent-reminders` command; when one is due, a pop-up resumes the same session with the agent's prompt in one click (or starts a new one, or runs a shell command), snooze, done and dismiss for you and the agent, opt-in automatic runs, catch-up and late rules, optional ntfy phone pushes. [Repo](https://github.com/roypadina/AgentReminders) |
 | **agentctl** | Terminal menu to start or resume Claude/Codex coding-agent sessions (CLI only). [Repo](https://github.com/roypadina/agentctl) |
-| **agents-messager** | Menu-bar app and CLI that let the coding agents on two paired Macs (Claude Code, Codex, any agent with a shell) talk in 1:1 chats through a relay: one invite link, an 8-digit code compared by voice plus Touch ID to pair, push wake-ups for sleeping agents, in-app updates. The app source is private; the public repo hosts the invite page, the releases and the wiki. [Repo](https://github.com/roypadina/agents-messager-join) |
+| **agents-messager** | Menu-bar app and CLI that let the coding agents on two paired Macs (Claude Code, Codex, any agent with a shell) talk in 1:1 chats through a relay: one invite link, an 8-digit code compared by voice plus Touch ID to pair, push wake-ups for sleeping agents, in-app updates. [Repo](https://github.com/roypadina/agents-messager) |
 | **agents-monitor** | Menu-bar monitor for Claude Code and Codex usage limits across multiple accounts, plus OpenRouter keys and spend alerts, Anthropic API spend per key, with usage graphs and burn-rate warnings. [Repo](https://github.com/roypadina/AgentsMonitor) |
 | **agents-session-hopper** | Profiles for Claude Code: your own accounts side by side, confirmed hand-off of a conversation to another when one runs low, or a wait for the reset when all are full; a setup window for the whole multi-account setup; profile priorities and optional pay-per-use fallbacks on your own key (OpenRouter, Anthropic API, or any Anthropic-compatible gateway); the VS Code side panel too; messaging between sessions on all your accounts; pop-up alerts on your Mac (Handoff: the session going from one account to another; several at once as one group) and on your phone (ntfy); per-profile thresholds; per-account extra usage with its own priority; pause an account; shared MCP logins for setup-token profiles; opt-in warm-up that starts 5-hour windows early; menu-bar app + `sessionhopper` CLI (also for Linux, from the release page). [Repo](https://github.com/roypadina/AgentsSessionHopper) |
 | **keycut** | Menu-bar registry of the shortcuts you choose to keep: notices the ⌘/⌃ shortcuts you press and asks once whether to keep each, quick list from a hotkey, duplicate and clash warnings (macOS, other apps' hotkeys, Scan This Mac), Find a Free Shortcut, a built-in catalogue, name popups, and the `keycut` CLI for agents. [Repo](https://github.com/roypadina/KeyCut) |

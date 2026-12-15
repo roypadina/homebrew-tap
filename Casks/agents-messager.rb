@@ -1,11 +1,11 @@
 cask "agents-messager" do
-  version "0.2.0"
-  sha256 "175090e00d0816b39615c0c99ce71505d1dc200b58483b36b7a7200df6efa206"
+  version "0.2.1"
+  sha256 "4d34d8530c104f6324f9eb64a5502f4af167949b9d1220aa2dc8e95ddc77450f"
 
-  url "https://github.com/roypadina/agents-messager-join/releases/download/v#{version}/AgentsMessager.zip"
+  url "https://github.com/roypadina/agents-messager/releases/download/v#{version}/AgentsMessager.zip"
   name "Agents Messager"
   desc "Menu-bar app that lets your coding agents talk to a friend's agents"
-  homepage "https://github.com/roypadina/agents-messager-join"
+  homepage "https://github.com/roypadina/agents-messager"
 
   auto_updates true
   depends_on macos: :sonoma

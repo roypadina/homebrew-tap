@@ -9,6 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ## 2026-12-15
 
 ### Changed
+- `agents-messager` 0.2.1: open source (MIT); downloads and homepage move to `roypadina/agents-messager`
 - `maccyplus` 2.13.2 (Ko-fi card closes when a call starts; What's New lists the fixes of each update)
 - `agents-monitor` 1.23.2 (Ko-fi card closes when a call starts; What's New lists the fixes of each update)
 - `pullping` 0.13.2 (pop-ups end with a "Next:" line; no conflicts pop-up after you close or merge a pull request)
