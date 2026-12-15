@@ -9,6 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ## 2026-12-15
 
 ### Changed
+- `agents-messager` 0.1.2 BETA (a resumed agent rejoins its agent-to-agent sessions by itself)
 - `agents-session-hopper` 1.32.1 (an account move resumes a session in the folder it was started in, never a sub-folder the agent `cd`-ed into)
 
 ## 2026-12-14
