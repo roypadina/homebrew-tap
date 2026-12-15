@@ -9,6 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ## 2026-12-15
 
 ### Changed
+- `agents-monitor` 1.23.2 (Ko-fi card closes when a call starts; What's New lists the fixes of each update)
 - `pullping` 0.13.2 (pop-ups end with a "Next:" line; no conflicts pop-up after you close or merge a pull request)
 - `meetalert` 1.20.0 (opt-in Heads-up alert before every meeting; ACK on the last "Not acknowledged" push now counts)
 - `agents-messager` 0.2.0, the first full release (in-app updates, Guide and What's New, About, feedback, Ko-fi card); the cask now has `auto_updates true`, so from 0.1.x update once with `brew upgrade --cask --greedy`
