@@ -9,6 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ## 2026-12-15
 
 ### Changed
+- `agents-messager` 0.2.0, the first full release (in-app updates, Guide and What's New, About, feedback, Ko-fi card); the cask now has `auto_updates true`, so from 0.1.x update once with `brew upgrade --cask --greedy`
 - `agents-session-hopper` 1.32.2 (What's New lists the fixes of each update)
 - `ntfybar` 1.15.1 (What's New lists the fixes of each update)
 - `agent-reminders` 0.3.1 BETA (What's New lists the fixes of each update)

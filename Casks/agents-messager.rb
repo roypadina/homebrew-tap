@@ -1,12 +1,13 @@
 cask "agents-messager" do
-  version "0.1.2"
-  sha256 "30ba5961169141fff930bfab5db6c0ec9fdbfb9c6296aef277de2b75d9a38366"
+  version "0.2.0"
+  sha256 "175090e00d0816b39615c0c99ce71505d1dc200b58483b36b7a7200df6efa206"
 
   url "https://github.com/roypadina/agents-messager-join/releases/download/v#{version}/AgentsMessager.zip"
   name "Agents Messager"
-  desc "BETA: Menu-bar chat that lets your coding agents talk to a friend's agents"
+  desc "Menu-bar app that lets your coding agents talk to a friend's agents"
   homepage "https://github.com/roypadina/agents-messager-join"
 
+  auto_updates true
   depends_on macos: :sonoma
 
   app "AgentsMessager.app"
@@ -19,7 +20,7 @@ cask "agents-messager" do
   ]
 
   caveats <<~EOS
-    BETA: pairing, the message format and the CLI may still change before 1.0.
+    Pairing, the message format and the CLI may still change before 1.0: both people should update.
 
     Agents Messager is signed with a self-made certificate (not notarized). Before the first launch run once:
       xattr -dr com.apple.quarantine "/Applications/AgentsMessager.app"
