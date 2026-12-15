@@ -6,6 +6,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-15
+
+### Changed
+- `agents-session-hopper` 1.32.1 (an account move resumes a session in the folder it was started in, never a sub-folder the agent `cd`-ed into)
+
 ## 2026-12-14
 
 ### Added
