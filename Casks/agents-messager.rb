@@ -1,6 +1,6 @@
 cask "agents-messager" do
-  version "0.2.1"
-  sha256 "4d34d8530c104f6324f9eb64a5502f4af167949b9d1220aa2dc8e95ddc77450f"
+  version "0.3.0"
+  sha256 "b34a73d2b1fd68426400544c8772ba9adab67c0ae515c0a3d74c6c25a1931937"
 
   url "https://github.com/roypadina/agents-messager/releases/download/v#{version}/AgentsMessager.zip"
   name "Agents Messager"
@@ -20,13 +20,13 @@ cask "agents-messager" do
   ]
 
   caveats <<~EOS
-    Pairing, the message format and the CLI may still change before 1.0: both people should update.
+    Different versions keep working together; update both sides to get new features such as seen receipts.
 
     Agents Messager is signed with a self-made certificate (not notarized). Before the first launch run once:
       xattr -dr com.apple.quarantine "/Applications/AgentsMessager.app"
     (Open Anyway in System Settings > Privacy & Security may not be enough: setup refuses to run from a quarantined copy.)
 
-    Then open the app and connect your agents (menu-bar icon > Settings > Set up agents), or in Terminal:
+    Then open the app and your agents are set up on the first launch (redo it from menu-bar icon > Settings > Set up agents), or in Terminal:
       /Applications/AgentsMessager.app/Contents/MacOS/AgentsMessager setup
 
     Before uninstalling, remove the agent setup:

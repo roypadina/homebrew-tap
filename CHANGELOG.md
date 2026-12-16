@@ -6,6 +6,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-16
+
+### Changed
+- `agents-messager` 0.3.0 (seen receipts, missed messages on join, agents set up on first launch, version handshake)
+
 ## 2026-12-15
 
 ### Changed
