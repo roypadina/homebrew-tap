@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
+- `agents-messager` 0.3.3 (hotfix: session settings no longer re-sent as a blocking error after a resume)
 - `agents-messager` 0.3.2 (optional approval of agents per session)
 - `agents-session-hopper` 1.32.3 (profiles that are not logged in are never picked)
 - `pullping` 0.14.0
