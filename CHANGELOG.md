@@ -6,6 +6,12 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-17
+
+### Changed
+
+- `pullping` 0.13.3
+
 ## 2026-12-16
 
 ### Changed
