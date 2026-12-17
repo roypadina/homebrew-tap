@@ -10,7 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
-- `pullping` 0.13.3
+- `pullping` 0.14.0
 
 ## 2026-12-16
 
