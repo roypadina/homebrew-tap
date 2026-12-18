@@ -1,6 +1,6 @@
 cask "languard" do
-  version "1.6.0"
-  sha256 "19b35c20479eb1882c8594390570619cce0ccba5962e51b54b2bef4c5e8ed930"
+  version "1.6.1"
+  sha256 "a7aebe4bd966e5f0b0568e09f80e050ab968f75f13a4e36b376c98e5a62f9be7"
 
   url "https://github.com/roypadina/LanGuard/releases/download/v#{version}/LanGuard.zip"
   name "LanGuard"

@@ -6,6 +6,12 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-18
+
+### Changed
+
+- `languard` 1.6.1 (Settings shows System Settings adapter names; fixes)
+
 ## 2026-12-17
 
 ### Changed
