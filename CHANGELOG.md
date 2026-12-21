@@ -6,6 +6,12 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-21
+
+### Changed
+
+- `agents-messager` 0.3.4 (rename a session's topic, allowed-agents list)
+
 ## 2026-12-18
 
 ### Changed
