@@ -19,7 +19,7 @@ brew install --cask roypadina/tap/languard
 |---|---|---|---|---|
 | [LanGuard](https://github.com/roypadina/LanGuard) | Wi-Fi off when you are wired, back on when you are not | `brew install --cask roypadina/tap/languard` | 14+ | Universal |
 | [MaccyPlus](https://github.com/roypadina/maccyplus) | Maccy plus rules, hotkeys, plugins and a CLI for AI agents | `brew install --cask roypadina/tap/maccyplus` | 14+ | Universal |
-| [Agents Monitor](https://github.com/roypadina/AgentsMonitor) | Claude Code, Codex, OpenRouter and Anthropic API usage before you hit a limit | `brew install --cask roypadina/tap/agents-monitor` | 14+ | Apple Silicon only |
+| [Agents Monitor](https://github.com/roypadina/AgentsMonitor) | Claude Code, Codex, OpenRouter and Anthropic API usage before you hit a limit | `brew install --cask roypadina/tap/agents-monitor` | 14+ | Universal |
 | [AgentsSessionHopper](https://github.com/roypadina/AgentsSessionHopper) | Run your Claude accounts side by side; continue a conversation on another when one runs low | `brew install --cask roypadina/tap/agents-session-hopper` | 14+ | Universal |
 | [MeetAlert](https://github.com/roypadina/MeetAlert) | Meeting alerts you cannot miss: a popup that stays, a phone push that escalates | `brew install --cask roypadina/tap/meetalert` | 14+ | Universal |
 | [SmartHiddenBar](https://github.com/roypadina/SmartHiddenBar) | Hide the menu bar clutter, reach it in one click | `brew install --cask roypadina/tap/smarthiddenbar` | 27+ | Apple Silicon only |
