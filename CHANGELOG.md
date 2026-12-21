@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
+- `meetalert` 1.21.0 (joining a meeting from the Mac ends its alerts)
 - `languard` 1.7.0 (rename adapters inside LanGuard; names from the current network Location only)
 
 ## 2026-12-21
