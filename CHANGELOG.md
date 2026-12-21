@@ -11,6 +11,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ### Changed
 
 - `ntfybar` 1.15.2 (usage data covers install source, update settings, launches and more settings)
+- `pullping` 0.14.1 (no second copy of a session when Ghostex does not answer; fixes)
 - `agents-monitor` 1.24.0 (API key switches and custom totals, add a Claude account by signing in)
 - `meetalert` 1.21.0 (joining a meeting from the Mac ends its alerts)
 - `languard` 1.7.0 (rename adapters inside LanGuard; names from the current network Location only)
