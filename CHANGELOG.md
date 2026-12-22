@@ -12,6 +12,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 - `obsidian-vault-git-watcher` 0.6.1 (Ko-fi and feedback cards wait for a quiet moment; usage data covers install source, launches and more)
 - `smarthiddenbar` 1.9.1 (hiding comes back after lock and display changes, crash and second-display fixes)
+- `window-organizer` 0.6.1 (calmer Ko-fi card; usage data covers install source, update settings and shortcut states)
 - `ntfybar` 1.15.2 (usage data covers install source, update settings, launches and more settings)
 - `pullping` 0.14.1 (no second copy of a session when Ghostex does not answer; fixes)
 - `agents-monitor` 1.24.0 (API key switches and custom totals, add a Claude account by signing in)
