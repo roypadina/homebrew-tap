@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
+- `obsidian-vault-git-watcher` 0.6.1 (Ko-fi and feedback cards wait for a quiet moment; usage data covers install source, launches and more)
 - `smarthiddenbar` 1.9.1 (hiding comes back after lock and display changes, crash and second-display fixes)
 - `ntfybar` 1.15.2 (usage data covers install source, update settings, launches and more settings)
 - `pullping` 0.14.1 (no second copy of a session when Ghostex does not answer; fixes)
