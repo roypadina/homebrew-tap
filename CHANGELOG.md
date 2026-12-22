@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
+- `agent-reminders` 0.4.0 (repeating reminders, agents mark a reminder seen and done, choose which pop-ups show)
 - `obsidian-vault-git-watcher` 0.6.1 (Ko-fi and feedback cards wait for a quiet moment; usage data covers install source, launches and more)
 - `smarthiddenbar` 1.9.1 (hiding comes back after lock and display changes, crash and second-display fixes)
 - `window-organizer` 0.6.1 (calmer Ko-fi card; usage data covers install source, update settings and shortcut states)
