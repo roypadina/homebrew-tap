@@ -16,6 +16,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 - `window-organizer` 0.6.1 (calmer Ko-fi card; usage data covers install source, update settings and shortcut states)
 - `vaultbar` 0.7.1 (usage data covers install source, update settings, launches and more settings; Ko-fi card fix)
 - `maccyplus` 2.13.3 (the Ko-fi card stays away after an action that only beeped; usage data covers install source, update settings and more settings)
+- `agents-session-hopper` 1.32.4 (support card fits when warm-up is used; fuller usage data)
 - `ntfybar` 1.15.2 (usage data covers install source, update settings, launches and more settings)
 - `pullping` 0.14.1 (no second copy of a session when Ghostex does not answer; fixes)
 - `agents-monitor` 1.24.0 (API key switches and custom totals, add a Claude account by signing in)
