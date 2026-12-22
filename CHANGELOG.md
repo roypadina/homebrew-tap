@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
+- `smarthiddenbar` 1.9.1 (hiding comes back after lock and display changes, crash and second-display fixes)
 - `ntfybar` 1.15.2 (usage data covers install source, update settings, launches and more settings)
 - `pullping` 0.14.1 (no second copy of a session when Ghostex does not answer; fixes)
 - `agents-monitor` 1.24.0 (API key switches and custom totals, add a Claude account by signing in)
