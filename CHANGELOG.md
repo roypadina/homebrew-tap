@@ -6,6 +6,12 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-23
+
+### Changed
+
+- `agents-session-hopper` 1.32.6 (a moved session no longer hangs on a one-time Claude Code notice)
+
 ## 2026-12-22
 
 ### Changed
