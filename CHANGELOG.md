@@ -11,6 +11,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 ### Changed
 
 - `agent-reminders` 0.5.0 (automatic runs open their session without coming to the front; Open Without Showing setting; Ghostex fixes)
+- `agents-session-hopper` 1.32.7 (a plugin's own monitor no longer holds a move to another account)
 - `agents-monitor` 1.24.1 (maintenance release: small internal fixes)
 - `meetalert` 1.21.1 (maintenance release: small internal fixes)
 - `ntfybar` 1.15.3 (maintenance release: small internal fixes)
