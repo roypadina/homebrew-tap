@@ -6,6 +6,22 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-25
+
+### Changed
+
+- `agent-reminders` 0.5.0 (automatic runs open their session without coming to the front; Open Without Showing setting; Ghostex fixes)
+- `agents-monitor` 1.24.1 (the Ko-fi card waits two weeks after a quit or shutdown cut it off)
+- `meetalert` 1.21.1 (the Ko-fi card waits two weeks after a quit or shutdown cut it off)
+- `ntfybar` 1.15.3 (the Ko-fi card waits two weeks after a quit or shutdown cut it off)
+- `keycut` 0.1.3 (the Ko-fi card waits two weeks after a quit or shutdown cut it off)
+- `maccyplus` 2.13.4 (the Ko-fi card waits two weeks after a quit or shutdown cut it off)
+- `languard` 1.7.1 (the Ko-fi card waits two weeks after a quit or shutdown cut it off)
+- `agents-messager` 0.3.5 (the Ko-fi card waits two weeks after a quit or shutdown cut it off)
+- `smarthiddenbar` 1.9.2 (the Ko-fi card waits two weeks after a quit or shutdown cut it off)
+- `window-organizer` 0.6.2 (the Ko-fi card waits two weeks after a quit or shutdown cut it off)
+- `obsidian-vault-git-watcher` 0.6.2 (the Ko-fi card waits two weeks after a quit or shutdown cut it off)
+
 ## 2026-12-23
 
 ### Changed
