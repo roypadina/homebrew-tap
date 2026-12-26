@@ -6,6 +6,12 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-26
+
+### Changed
+
+- `pullping` 0.15.0 (a new look; events reach the open Claude Code session; missed runs are caught up; discussions; rules that wait before they start; every setting on the command line)
+
 ## 2026-12-25
 
 ### Changed
