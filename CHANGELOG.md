@@ -12,6 +12,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 - `agents-messager` 0.4.0 (a new look: one sentence on top, what needs you comes first)
 - `agents-messager` 0.3.6 (the window's Terminate, Clear history and Remove connection buttons work again; a topic can be removed)
+- `pullping` 0.16.0 (Dismiss until something new happens; follow every pull request in chosen repositories; Resume only offers a session that worked on the item; no false "CI failed" from replaced checks)
 - `pullping` 0.15.1 (the menu-bar panel no longer comes back empty; a click on an agent button says that it starts, runs and is done)
 - `pullping` 0.15.0 (a new look; events reach the open Claude Code session; missed runs are caught up; discussions; rules that wait before they start; every setting on the command line)
 
