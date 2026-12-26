@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
+- `pullping` 0.15.1 (the menu-bar panel no longer comes back empty; a click on an agent button says that it starts, runs and is done)
 - `pullping` 0.15.0 (a new look; events reach the open Claude Code session; missed runs are caught up; discussions; rules that wait before they start; every setting on the command line)
 
 ## 2026-12-25
