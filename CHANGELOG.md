@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
+- `agents-monitor` 1.25.0 (Gemini accounts, more limits from OpenAI accounts; a new look)
 - `pullping` 0.17.0 (no access to your code needed with a fine-grained token (thanks to @broots144); rules on their own page)
 - `maccyplus` 2.14.0 (new look for the history popup and windows; Settings in a sidebar)
 - `ntfybar` 1.16.0 (a panel of recent messages on the bell, mute a topic, undo; a new look)
