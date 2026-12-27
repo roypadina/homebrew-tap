@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
+- `agent-reminders` 0.6.0 (a new look, and Undo in the panel (BETA))
 - `window-organizer` 0.7.0 (new look for Settings, Welcome and About)
 - `keycut` 0.2.0 (correct a shortcut's app or ignore a clash; a new look)
 - `smarthiddenbar` 1.10.0 (new look for Settings, About and Welcome)
