@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
+- `window-organizer` 0.7.0 (new look for Settings, Welcome and About)
 - `keycut` 0.2.0 (correct a shortcut's app or ignore a clash; a new look)
 - `smarthiddenbar` 1.10.0 (new look for Settings, About and Welcome)
 - `obsidian-vault-git-watcher` 0.7.0 (a panel under the menu bar icon; a vault that read Clean without being saved is fixed, and commits refuse conflict markers)

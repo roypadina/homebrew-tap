@@ -1,6 +1,6 @@
 cask "window-organizer" do
-  version "0.6.2"
-  sha256 "63670c65cdc786569333b9c8b75ae8016d8e72e0cae47520ebab600e0468cec4"
+  version "0.7.0"
+  sha256 "70c4d051dd5e598125f4076683dca7f3ff3a646420791d302ccfde44f20f0738"
 
   url "https://github.com/roypadina/window-organizer/releases/download/v#{version}/Window-Organizer.zip"
   name "Window Organizer"
