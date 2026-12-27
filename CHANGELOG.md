@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
+- `vaultbar` 0.8.0 (a panel for your vaults, a new look, a Missing state and locking fixes)
 - `agents-session-hopper` 1.33.0 (a new look, shared with the other menu-bar apps; Settings in a sidebar)
 - `agents-monitor` 1.25.0 (Gemini accounts, more limits from OpenAI accounts; a new look)
 - `pullping` 0.17.0 (no access to your code needed with a fine-grained token (thanks to @broots144); rules on their own page)
