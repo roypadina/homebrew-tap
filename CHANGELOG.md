@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
+- `languard` 1.8.0 (a panel on the menu bar icon, a new look, and a fix for Wi-Fi staying off)
 - `vaultbar` 0.8.0 (a panel for your vaults, a new look, a Missing state and locking fixes)
 - `agents-session-hopper` 1.33.0 (a new look, shared with the other menu-bar apps; Settings in a sidebar)
 - `agents-monitor` 1.25.0 (Gemini accounts, more limits from OpenAI accounts; a new look)
