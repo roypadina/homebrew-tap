@@ -1,6 +1,6 @@
 cask "maccyplus" do
-  version "2.13.4"
-  sha256 "65b51258f4681ae6bb0266f56765a9c7e8917df4f815f6de09b1ac5937ed806f"
+  version "2.14.0"
+  sha256 "a4787fae026dfbbe2a1d7807b19b466723acd6c95c66c47739a6145658322815"
 
   url "https://github.com/roypadina/maccyplus/releases/download/v#{version}/MaccyPlus.zip"
   name "MaccyPlus"

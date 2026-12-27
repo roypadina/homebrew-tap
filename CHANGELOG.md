@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
+- `maccyplus` 2.14.0 (new look for the history popup and windows; Settings in a sidebar)
 - `ntfybar` 1.16.0 (a panel of recent messages on the bell, mute a topic, undo; a new look)
 - `agents-messager` 0.5.0 (keyboard, dragging and copying work again; Settings in the new look)
 - `agent-reminders` 0.6.0 (a new look, and Undo in the panel (BETA))
