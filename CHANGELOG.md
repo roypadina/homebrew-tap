@@ -6,6 +6,12 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-27
+
+### Changed
+
+- `meetalert` 1.22.0 (a new look for every alert, with a bigger countdown and Join on the small Island)
+
 ## 2026-12-26
 
 ### Changed
