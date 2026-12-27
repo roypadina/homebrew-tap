@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
+- `smarthiddenbar` 1.10.0 (new look for Settings, About and Welcome)
 - `obsidian-vault-git-watcher` 0.7.0 (a panel under the menu bar icon; a vault that read Clean without being saved is fixed, and commits refuse conflict markers)
 - `meetalert` 1.22.0 (a new look for every alert, with a bigger countdown and Join on the small Island)
 
