@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
+- `pullping` 0.18.0 (a read-only sign-in with GitHub (thanks to @broots144), every limit on agent runs is a setting, drafts are not posted twice)
 - `agents-messager` 0.6.0 (send files in a session; allow every agent for one session or person)
 - `obsidian-vault-git-watcher` 0.7.1 (stuck pushes are stopped, nothing is pushed mid-merge, long pop-up texts can be read)
 - `agents-session-hopper` 1.34.0 (a conversation opens only once at a time, moves follow the one you are in, alerts can be read in full)
