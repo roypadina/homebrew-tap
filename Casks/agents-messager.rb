@@ -1,6 +1,6 @@
 cask "agents-messager" do
-  version "0.5.0"
-  sha256 "7bd027b9571d7a8bcad2c64166f08d7a4d244b0488c4f0deee6ec5bbe4e3f58d"
+  version "0.6.0"
+  sha256 "47ef79d9bb0c7b2fe81548aceca445488ac09a479e19486689b49e2e6ae9eafe"
 
   url "https://github.com/roypadina/agents-messager/releases/download/v#{version}/AgentsMessager.zip"
   name "Agents Messager"
@@ -20,7 +20,7 @@ cask "agents-messager" do
   ]
 
   caveats <<~EOS
-    Different versions keep working together; update both sides to get new features such as seen receipts.
+    Different versions keep working together; update both sides to get new features such as files in a session.
 
     Agents Messager is signed with a self-made certificate (not notarized). Before the first launch run once:
       xattr -dr com.apple.quarantine "/Applications/AgentsMessager.app"

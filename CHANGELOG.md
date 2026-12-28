@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
+- `agents-messager` 0.6.0 (send files in a session; allow every agent for one session or person)
 - `obsidian-vault-git-watcher` 0.7.1 (stuck pushes are stopped, nothing is pushed mid-merge, long pop-up texts can be read)
 - `agents-session-hopper` 1.34.0 (a conversation opens only once at a time, moves follow the one you are in, alerts can be read in full)
 - `agents-monitor` 1.25.1 (logins the app keeps itself stay signed in; fewer repeated and false alerts)
