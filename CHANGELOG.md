@@ -6,6 +6,14 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-28
+
+### Changed
+
+- `agent-reminders` 0.6.1 (long reminder titles can be read in full)
+- `meetalert` 1.22.1 (long meeting titles can be read in full)
+- `ntfybar` 1.16.1 (long message titles can be read in full)
+
 ## 2026-12-27
 
 ### Changed
