@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
+- `agents-session-hopper` 1.34.0 (a conversation opens only once at a time, moves follow the one you are in, alerts can be read in full)
 - `agents-monitor` 1.25.1 (logins the app keeps itself stay signed in; fewer repeated and false alerts)
 - `agent-reminders` 0.6.1 (long reminder titles can be read in full)
 - `meetalert` 1.22.1 (long meeting titles can be read in full)
