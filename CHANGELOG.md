@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
+- `ntfybar` 1.16.3 (nothing unsent or unsaved is lost at a quit or an update; a damaged history no longer stops the app; waiting commands follow your settings)
 - `agents-messager` 0.6.1 (file rules and approvals are kept when the history cannot be read)
 - `pullping` 0.19.0 (one click shows exactly what is new; news that is over is no longer new; review requests with two accounts are told once)
 - `agents-session-hopper` 1.34.1 (runs that save no conversation can overlap again; shared MCP logins you deleted stay deleted; a run on a Claude profile always uses that account)
