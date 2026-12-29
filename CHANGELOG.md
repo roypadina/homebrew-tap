@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
+- `agents-session-hopper` 1.34.2 (quitting waits for a cloud job change or a skill installation; your own hooks and status line stay; Settings names all network use)
 - `agents-monitor` 1.25.2 (long alert titles can be read; quitting waits until a renewed or new login is saved)
 - `ntfybar` 1.16.3 (nothing unsent or unsaved is lost at a quit or an update; a damaged history no longer stops the app; waiting commands follow your settings)
 - `agents-messager` 0.6.1 (file rules and approvals are kept when the history cannot be read)
