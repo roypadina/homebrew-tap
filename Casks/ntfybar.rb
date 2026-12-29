@@ -1,6 +1,6 @@
 cask "ntfybar" do
-  version "1.16.3"
-  sha256 "b0b728ee80d5c2e48760759ca43bf897cf7183e8e50af2fcae0222b89332708d"
+  version "1.17.0"
+  sha256 "6174e3a32e965f535cc607611ee5ba2e603b86bfb2fe0d337a6062ee2b799ff2"
 
   url "https://github.com/roypadina/NtfyBar/releases/download/v#{version}/NtfyBar.zip"
   name "NtfyBar"
