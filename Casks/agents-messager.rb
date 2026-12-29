@@ -1,6 +1,6 @@
 cask "agents-messager" do
-  version "0.6.0"
-  sha256 "47ef79d9bb0c7b2fe81548aceca445488ac09a479e19486689b49e2e6ae9eafe"
+  version "0.6.1"
+  sha256 "3a517daa12078aa92fd694bedb9872ea85055a2cf75fa40206396d2b5d2f8e2b"
 
   url "https://github.com/roypadina/agents-messager/releases/download/v#{version}/AgentsMessager.zip"
   name "Agents Messager"
