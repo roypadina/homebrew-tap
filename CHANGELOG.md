@@ -6,6 +6,12 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-29
+
+### Changed
+
+- `ntfybar` 1.16.2 (a saved login is only used for the server it was saved for; Settings keep newer changes; quitting finishes what is under way)
+
 ## 2026-12-28
 
 ### Changed
