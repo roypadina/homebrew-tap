@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
+- `agents-session-hopper` 1.34.1 (runs that save no conversation can overlap again; shared MCP logins you deleted stay deleted; a run on a Claude profile always uses that account)
 - `ntfybar` 1.16.2 (a saved login is only used for the server it was saved for; Settings keep newer changes; quitting finishes what is under way)
 
 ## 2026-12-28
