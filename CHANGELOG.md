@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
+- `agents-monitor` 1.26.0 (a command line, `agents-monitor`; export and import the account list; choose how new keys start)
 - `agents-session-hopper` 1.35.0 (export and import the profile list)
 - `ntfybar` 1.18.0 (a command line, `ntfybar`; send files from Finder; what you sent stays yours after a restart)
 - `pullping` 0.19.1 (an unsent report is kept over a quit; the usage-data switch is in Welcome)

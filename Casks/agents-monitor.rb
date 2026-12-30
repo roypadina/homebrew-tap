@@ -1,6 +1,6 @@
 cask "agents-monitor" do
-  version "1.25.2"
-  sha256 "0f6eca45d0379cb57ae30b6e9cd8979bb03d2d9cefe80839ea9a97076d00d8c6"
+  version "1.26.0"
+  sha256 "bcce42330248945b3ea88581fb84fc2281f9be1be5defb071f3a7c8addccf852"
 
   url "https://github.com/roypadina/AgentsMonitor/releases/download/v#{version}/AgentsMonitor.zip"
   name "Agents Monitor"
@@ -11,6 +11,7 @@ cask "agents-monitor" do
   depends_on macos: :sonoma
 
   app "AgentsMonitor.app"
+  binary "#{appdir}/AgentsMonitor.app/Contents/Helpers/agents-monitor"
 
   zap trash: [
     "~/Library/Application Support/AgentsMonitor",
