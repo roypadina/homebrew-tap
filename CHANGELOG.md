@@ -10,6 +10,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
+- `maccyplus` 2.14.1 (an unsent report is kept over a quit; the usage-data switch is in Welcome; Guide and Welcome name your own shortcuts)
+- `obsidian-vault-git-watcher` 0.7.2 (an unsent report is kept over a quit; the usage-data switch is in Welcome)
+- `vaultbar` 0.8.1 (an unsent report is kept over a quit; the usage-data switch is in Welcome)
+- `smarthiddenbar` 1.10.1 (an unsent report is kept over a quit; the usage-data switch is in Welcome)
 - `languard` 1.8.1 (an unsent report is kept over a quit; the usage-data switch is in Welcome)
 - `agent-reminders` 0.6.2 (an unsent report is kept over a quit; the usage-data switch is in Welcome)
 - `meetalert` 1.22.2 (an unsent report is kept over a quit; the usage-data switch is in Welcome)
