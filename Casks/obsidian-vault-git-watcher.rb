@@ -20,7 +20,7 @@ cask "obsidian-vault-git-watcher" do
       ]
 
   caveats <<~EOS
-    Obsidian Vault Git Watcher is ad-hoc signed (not notarized), so on first launch macOS may block it.
+    Obsidian Vault Git Watcher is signed with the developer's own certificate (not notarized), so on first launch macOS may block it.
     Open System Settings > Privacy & Security and click Open Anyway, or run once:
       xattr -dr com.apple.quarantine /Applications/ObsidianVaultGitWatcher.app
   EOS

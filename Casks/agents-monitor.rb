@@ -19,7 +19,7 @@ cask "agents-monitor" do
   ]
 
   caveats <<~EOS
-    Agents Monitor is ad-hoc signed (not notarized), so on first launch macOS may block it.
+    Agents Monitor is signed with the developer's own certificate (not notarized), so on first launch macOS may block it.
     On macOS 15+ open it once, then click "Open Anyway" in System Settings > Privacy & Security, or run once:
       xattr -dr com.apple.quarantine "/Applications/AgentsMonitor.app"
 
