@@ -20,7 +20,7 @@ cask "vaultbar" do
       ]
 
   caveats <<~EOS
-    VaultBar is ad hoc signed (not notarized), so on first launch macOS may block it.
+    VaultBar is signed with the developer's own certificate (not notarized), so on first launch macOS may block it.
     Open System Settings > Privacy & Security and click Open Anyway (right-click > Open no longer works on macOS 15+), or run once:
       xattr -dr com.apple.quarantine /Applications/VaultBar.app
   EOS
