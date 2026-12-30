@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
+- `ntfybar` 1.18.0 (a command line, `ntfybar`; send files from Finder; what you sent stays yours after a restart)
 - `pullping` 0.19.1 (an unsent report is kept over a quit; the usage-data switch is in Welcome)
 - `agents-messager` 0.6.2 (an unsent report is kept over a quit; the usage-data switch is in Welcome; setting up Claude Code no longer waits for ever)
 - `maccyplus` 2.14.1 (an unsent report is kept over a quit; the usage-data switch is in Welcome; Guide and Welcome name your own shortcuts)
