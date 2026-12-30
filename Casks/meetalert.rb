@@ -1,6 +1,6 @@
 cask "meetalert" do
-  version "1.22.1"
-  sha256 "a47ab6231dab03e5503f5dfdc7c0f46f062f572c0d78124fa6728a9015f0e743"
+  version "1.22.2"
+  sha256 "6cafa4364b4b8af28c670afa6fec50e7c7ba73eeea1a62c7c17641ee0a933b91"
 
   url "https://github.com/roypadina/MeetAlert/releases/download/v#{version}/MeetAlert.zip"
   name "MeetAlert"

@@ -1,6 +1,6 @@
 cask "agent-reminders" do
-  version "0.6.1"
-  sha256 "02dd9c258deb8403a0eada5f7959f6452189bb56a8ebda94bd7fce5dc5119d65"
+  version "0.6.2"
+  sha256 "41988d24618edbf447501b9df347044eeec1aec56a5998c632ca311e918d3e02"
 
   url "https://github.com/roypadina/AgentReminders/releases/download/v#{version}/AgentReminders.zip"
   name "Agent Reminders"

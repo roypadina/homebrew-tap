@@ -6,6 +6,15 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-30
+
+### Changed
+
+- `languard` 1.8.1 (an unsent report is kept over a quit; the usage-data switch is in Welcome)
+- `agent-reminders` 0.6.2 (an unsent report is kept over a quit; the usage-data switch is in Welcome)
+- `meetalert` 1.22.2 (an unsent report is kept over a quit; the usage-data switch is in Welcome)
+- `window-organizer` 0.7.1 (an unsent report is kept over a quit; the usage-data switch is in Welcome)
+
 ## 2026-12-29
 
 ### Changed
