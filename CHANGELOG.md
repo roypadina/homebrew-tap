@@ -10,6 +10,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
+- `pullping` 0.19.1 (an unsent report is kept over a quit; the usage-data switch is in Welcome)
+- `agents-messager` 0.6.2 (an unsent report is kept over a quit; the usage-data switch is in Welcome; setting up Claude Code no longer waits for ever)
 - `maccyplus` 2.14.1 (an unsent report is kept over a quit; the usage-data switch is in Welcome; Guide and Welcome name your own shortcuts)
 - `obsidian-vault-git-watcher` 0.7.2 (an unsent report is kept over a quit; the usage-data switch is in Welcome)
 - `vaultbar` 0.8.1 (an unsent report is kept over a quit; the usage-data switch is in Welcome)
