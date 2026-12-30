@@ -19,7 +19,7 @@ cask "ntfybar" do
 
   caveats <<~EOS
     NtfyBar is signed with the developer's own certificate (not notarized), so on first launch macOS may block it.
-    Right-click NtfyBar in /Applications and choose Open, or run once:
+    Open System Settings > Privacy & Security and click Open Anyway (right-click > Open no longer works on macOS 15+), or run once:
       xattr -dr com.apple.quarantine "/Applications/NtfyBar.app"
   EOS
 end
