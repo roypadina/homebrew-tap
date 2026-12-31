@@ -1,6 +1,6 @@
 cask "pullping" do
-  version "0.19.1"
-  sha256 "4fcf0dfce91a353470963f86168a39451697e066b468a4961d45356afc8a8269"
+  version "0.20.0"
+  sha256 "950ba46404c536d5763fba698ba889284d87ca217d4128eb4efb4fde72b3cfcd"
 
   url "https://github.com/roypadina/PullPing/releases/download/v#{version}/PullPing.zip"
   name "PullPing"

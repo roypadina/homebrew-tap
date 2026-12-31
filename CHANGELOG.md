@@ -6,6 +6,22 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ## [Unreleased]
 
+## 2026-12-31
+
+### Changed
+
+- `meetalert` 1.23.0 (choose when a pop-up tells about a new version; the menu always shows it, with the changes of every missed version; pop-ups can be moved; asks about new events, or lets your own agent decide)
+- `agent-reminders` 0.7.0 (choose when a pop-up tells about a new version; the menu always shows it, with the changes of every missed version; pop-ups can be moved)
+- `window-organizer` 0.8.0 (choose when a pop-up tells about a new version; the menu always shows it, with the changes of every missed version)
+- `smarthiddenbar` 1.11.0 (choose when a pop-up tells about a new version; the menu always shows it, with the changes of every missed version)
+- `pullping` 0.20.0 (choose when a pop-up tells about a new version; the menu always shows it, with the changes of every missed version; pop-ups can be moved)
+- `languard` 1.9.0 (choose when a pop-up tells about a new version; the menu always shows it, with the changes of every missed version)
+- `obsidian-vault-git-watcher` 0.8.0 (choose when a pop-up tells about a new version; the menu always shows it, with the changes of every missed version; pop-ups can be moved and snoozed)
+- `agents-monitor` 1.27.0 (choose when a pop-up tells about a new version; the menu always shows it, with the changes of every missed version; pop-ups can be moved and snoozed)
+- `agents-messager` 0.7.0 (choose when a pop-up tells about a new version; the menu always shows it, with the changes of every missed version; pop-ups can be moved and snoozed)
+- `keycut` 0.3.0 (choose when a pop-up tells about a new version; the menu always shows it, with the changes of every missed version)
+- `vaultbar` 0.9.0 (choose when a pop-up tells about a new version; the menu always shows it, with the changes of every missed version)
+
 ## 2026-12-30
 
 ### Changed
