@@ -10,6 +10,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com).
 
 ### Changed
 
+- `maccyplus` 2.15.0 (choose when a pop-up tells about a new version; the menu always shows it, with the changes of every missed version)
+- `ntfybar` 1.19.0 (choose when a pop-up tells about a new version; the menu always shows it, with the changes of every missed version; pop-ups can be moved and snoozed)
 - `meetalert` 1.23.0 (choose when a pop-up tells about a new version; the menu always shows it, with the changes of every missed version; pop-ups can be moved; asks about new events, or lets your own agent decide)
 - `agent-reminders` 0.7.0 (choose when a pop-up tells about a new version; the menu always shows it, with the changes of every missed version; pop-ups can be moved)
 - `window-organizer` 0.8.0 (choose when a pop-up tells about a new version; the menu always shows it, with the changes of every missed version)
